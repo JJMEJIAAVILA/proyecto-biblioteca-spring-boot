@@ -1,0 +1,7 @@
+package com.biblioteca.repository;
+
+import com.biblioteca.model.Dvd;
+import org.springframework.data.jpa.repository.JpaRepository;
+
+public interface DvdRepository extends JpaRepository<Dvd, Long> {
+}
